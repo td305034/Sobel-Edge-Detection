@@ -1,0 +1,227 @@
+[
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 40,
+    "threadCount": 1
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 17,
+    "threadCount": 2
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 8,
+    "threadCount": 32
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 12,
+    "threadCount": 64
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 8,
+    "threadCount": 8
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 13,
+    "threadCount": 4
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 8,
+    "threadCount": 4
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 9,
+    "threadCount": 8
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 9,
+    "threadCount": 8
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 30,
+    "threadCount": 1
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 28,
+    "threadCount": 1
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 14,
+    "threadCount": 2
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 14,
+    "threadCount": 2
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 7,
+    "threadCount": 32
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 9,
+    "threadCount": 64
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 9,
+    "threadCount": 16
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 7,
+    "threadCount": 16
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 7,
+    "threadCount": 16
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 12,
+    "threadCount": 4
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 8,
+    "threadCount": 32
+  },
+  {
+    "functionName": "Asembler",
+    "executionTimeMs": 8,
+    "threadCount": 64
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 250,
+    "threadCount": 1
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 143,
+    "threadCount": 1
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 158,
+    "threadCount": 1
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 69,
+    "threadCount": 2
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 72,
+    "threadCount": 2
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 38,
+    "threadCount": 4
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 29,
+    "threadCount": 16
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 28,
+    "threadCount": 16
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 28,
+    "threadCount": 32
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 29,
+    "threadCount": 32
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 30,
+    "threadCount": 32
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 30,
+    "threadCount": 64
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 36,
+    "threadCount": 64
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 31,
+    "threadCount": 64
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 32,
+    "threadCount": 8
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 32,
+    "threadCount": 8
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 32,
+    "threadCount": 8
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 135,
+    "threadCount": 4
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 38,
+    "threadCount": 4
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 37,
+    "threadCount": 4
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 37,
+    "threadCount": 4
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 72,
+    "threadCount": 2
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 34,
+    "threadCount": 16
+  },
+  {
+    "functionName": "Cpp",
+    "executionTimeMs": 38,
+    "threadCount": 4
+  }
+]
